@@ -1,5 +1,8 @@
 # Vault
 
+**In use:** I use vault on my own projects. v0.3.1 shipped on 14 November 2026 for Apple silicon
+and Intel.
+
 An offline, single-user Mac app for capturing and shaping design tokens: colours, fonts, palettes
 and type scales. It is a library for saved colours and fonts, and a studio that generates palettes and type scales
 from a project's colours and fonts. Everything stays on the machine: the library in a SQLite
